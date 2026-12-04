@@ -8,6 +8,7 @@
   <link rel="canonical" href="https://ioncodex.org/">
   <meta name="theme-color" content="#0f1224">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="IONCODEX">
   <meta property="og:title" content="IONCODEX LTD · Independent UK software studio">
@@ -26,6 +27,7 @@
         "legalName": "IONCODEX LTD",
         "description": "Independent software studio in the United Kingdom.",
         "url": "https://ioncodex.org/",
+        "logo": "https://ioncodex.org/assets/brand/ioncodex-logo-512.png",
         "email": "contact@ioncodex.org",
         "foundingDate": "2025-10-21",
         "address": {
@@ -53,11 +55,11 @@
         "@type": "MobileApplication",
         "name": "MoonCycle",
         "url": "https://mooncycle.fit/",
-        "description": "A private period and cycle tracker, with an optional AI chat and a space for your partner. You choose what they see.",
+        "description": "A period tracker that's open to everyone, with no account needed to start. A subscription adds an AI chat and extras for your partner. You choose what they see.",
         "operatingSystem": "Android",
         "applicationCategory": "HealthApplication",
         "installUrl": "https://play.google.com/store/apps/details?id=com.ioncodex.mooncycle",
-        "inLanguage": ["en-GB", "ro"],
+        "inLanguage": ["en-GB", "ro", "de", "fr", "es", "it", "pl", "nl", "uk"],
         "image": "https://ioncodex.org/assets/mooncycle-icon.jpg",
         "screenshot": [
           "https://ioncodex.org/assets/mooncycle/today.jpg",
@@ -66,9 +68,9 @@
         ],
         "offers": {
           "@type": "Offer",
-          "price": "4.99",
+          "price": "0",
           "priceCurrency": "GBP",
-          "description": "Monthly subscription after a 7-day free trial. The partner's side is free."
+          "description": "Free to download and track. An optional subscription (£4.99 a month or £49.99 a year, 7 days free) adds the AI chat and partner extras. The partner's side is free."
         },
         "publisher": { "@id": "https://ioncodex.org/#org" }
       },
@@ -194,14 +196,14 @@
     .app-icon { flex: none; width: 76px; height: 76px; border-radius: 22%; box-shadow: 0 10px 26px rgba(15, 18, 36, 0.2); }
     .product h3 { font-size: 28px; line-height: 1.15; margin: 0; }
     .product .tagline { margin: 4px 0 0; font-size: 18px; font-weight: 600; color: var(--ink); }
-    .product.mooncycle h3 { font-family: Georgia, "Times New Roman", serif; color: #c2486a; }
+    .product.mooncycle h3 { font-family: Georgia, "Times New Roman", serif; color: #7a5cc4; }
     .product.autoshot h3 .pro { color: var(--gold); }
-    @media (prefers-color-scheme: dark) { .product.mooncycle h3 { color: #f2b8c6; } }
+    @media (prefers-color-scheme: dark) { .product.mooncycle h3 { color: #c9b6f2; } }
     .pill { display: inline-block; margin: 0 0 14px; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; }
-    .pill.launch { background: #fbe4ec; color: #9b2c4f; }
+    .pill.launch { background: #ece6f8; color: #4f3a8f; }
     .pill.testing { background: #f6ecd9; color: #7a5316; }
     @media (prefers-color-scheme: dark) {
-      .pill.launch { background: #3a1c2a; color: #f6b7cb; }
+      .pill.launch { background: #2a2140; color: #cdbdf5; }
       .pill.testing { background: #2e2414; color: #e5b05c; }
     }
     .product-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: start; }
@@ -288,11 +290,12 @@
   <header class="top">
     <div class="wrap">
       <a class="brand" href="#top" aria-label="IONCODEX home">
-        <svg viewBox="0 0 32 32" aria-hidden="true">
-          <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a5a1ff"/><stop offset="1" stop-color="#5eead4"/></linearGradient></defs>
-          <ellipse cx="16" cy="16" rx="14" ry="6.5" fill="none" stroke="url(#g)" stroke-width="2" transform="rotate(-30 16 16)"/>
-          <ellipse cx="16" cy="16" rx="14" ry="6.5" fill="none" stroke="url(#g)" stroke-width="2" transform="rotate(30 16 16)" opacity=".55"/>
-          <circle cx="16" cy="16" r="3.6" fill="url(#g)"/>
+        <svg viewBox="4 4 56 56" aria-hidden="true">
+          <defs><linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#0EA5A4"/></linearGradient></defs>
+          <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#ig)"/>
+          <path d="M23 29 L23 46" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <circle cx="23" cy="18.5" r="3.6" fill="#fff"/>
+          <path d="M34 25 L45 35.5 L34 46" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
         </svg>
         IONCODEX
       </a>
@@ -336,10 +339,10 @@
             <div class="product-body">
               <div class="product-text">
                 <p class="pill launch">Out now on Google Play · App Store coming soon</p>
-                <p>MoonCycle is a period and cycle tracker that helps you recognise your patterns and find useful answers about what's happening throughout your cycle, with an optional AI chat for everyday questions.</p>
+                <p>MoonCycle is a period tracker that's open to everyone. Log your period, symptoms, mood, energy and sleep, see your patterns over time and get daily insights, with no account needed to start. An optional AI chat answers everyday questions about your cycle.</p>
                 <p>If you'd like your partner to be part of it, there's a space for them too, with daily tips in the tone they like. You choose exactly what they see, and your detailed log stays on your phone.</p>
                 <ul class="tags">
-                  <li>Android</li><li>iPhone coming soon</li><li>English · Română</li>
+                  <li>Android</li><li>iPhone coming soon</li><li>9 languages</li>
                 </ul>
                 <p class="app-links"><a class="store" href="https://play.google.com/store/apps/details?id=com.ioncodex.mooncycle"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="162" height="48"></a><a class="more" href="https://mooncycle.fit">Explore MoonCycle →</a></p>
                 <!-- When the App Store listing is live: https://apps.apple.com/app/id6827181527
@@ -347,8 +350,9 @@
               </div>
               <ul class="facts">
                 <li><strong>On Google Play now</strong><span>Launched 16 November 2026. The iPhone version is coming soon to the App Store.</span></li>
-                <li><strong>7 days free</strong><span>Then £4.99 a month or £49.99 a year in the UK, or €4.99 / €49.99 in the EU. Cancel any time in your store account.</span></li>
-                <li><strong>Free for your partner</strong><span>Your partner's side of the app costs nothing.</span></li>
+                <li><strong>Open to everyone</strong><span>The cycle ring, calendar, predictions, logging, reminders, patterns and insight cards need no account and no payment.</span></li>
+                <li><strong>Extras with a subscription</strong><span>The AI chat and the partner extras. £4.99 a month or £49.99 a year in the UK, or €4.99 / €49.99 in the euro countries, with 7 days free for new subscribers. Cancel any time in your store account.</span></li>
+                <li><strong>Free for your partner</strong><span>Sharing your phase and day needs only an account, and your partner never pays.</span></li>
                 <li><strong>Private by design</strong><span>No advertising, no selling your data, nothing shared unless you choose.</span></li>
               </ul>
             </div>
