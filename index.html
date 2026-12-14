@@ -84,7 +84,7 @@
         "installUrl": "https://play.google.com/store/apps/details?id=com.ioncodex.autoshot",
         "inLanguage": ["en", "ro"],
         "image": "https://ioncodex.org/assets/autoshot/icon.png",
-        "screenshot": "https://ioncodex.org/assets/autoshot/velar-after.jpg",
+        "screenshot": ["https://ioncodex.org/assets/autoshot/velar-after.jpg", "https://ioncodex.org/assets/autoshot/velar-premium-after.jpg"],
         "offers": {
           "@type": "Offer",
           "price": "7.50",
@@ -237,6 +237,8 @@
 
     /* Autoshot.pro before and after */
     .compare-fig { margin: 0; }
+    .compare-set { display: grid; gap: 22px; }
+    .compare-note { margin: -8px 0 0; font-size: 14px; color: var(--muted); }
     .compare {
       --at: 50%;
       position: relative; aspect-ratio: 16 / 10; overflow: hidden;
@@ -384,6 +386,7 @@
                 </ul>
                 <p class="app-links"><a class="store" href="https://play.google.com/store/apps/details?id=com.ioncodex.autoshot"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="162" height="48"></a><a class="more" href="https://autoshot.pro/en/">Visit autoshot.pro →</a></p>
               </div>
+              <div class="compare-set">
               <figure class="compare-fig">
                 <div class="compare">
                   <img src="assets/autoshot/velar-after.jpg" alt="After: a black Range Rover Velar in Autoshot.pro's white studio" width="1280" height="800" loading="lazy" decoding="async">
@@ -392,8 +395,20 @@
                   <span class="tag b">Before</span><span class="tag a">After</span>
                   <input type="range" min="0" max="100" value="50" aria-label="Compare the photo before and after Autoshot.pro">
                 </div>
-                <figcaption>A real Autoshot.pro Standard photo, taken with a phone. Drag to compare; the plate is blurred.</figcaption>
+                <figcaption><strong>Standard photo</strong> · 1 credit. A clean cut-out with a natural shadow; the car's own pixels stay untouched.</figcaption>
               </figure>
+              <figure class="compare-fig">
+                <div class="compare">
+                  <img src="assets/autoshot/velar-premium-after.jpg" alt="After, a Premium photo: the black Range Rover Velar in a white studio, the reflections gone" width="640" height="400" loading="lazy" decoding="async">
+                  <img class="before" src="assets/autoshot/velar-premium-before.jpg" alt="Before: the Range Rover Velar on a road, with trees and buildings reflected in its black paint" width="640" height="400" loading="lazy" decoding="async">
+                  <div class="handle" aria-hidden="true"></div>
+                  <span class="tag b">Before</span><span class="tag a">After</span>
+                  <input type="range" min="0" max="100" value="50" aria-label="Compare the Premium photo before and after Autoshot.pro">
+                </div>
+                <figcaption><strong>Premium photo</strong> · 5 credits. Reflections cleaned from the paintwork, clear glass and lighting suited to the car.</figcaption>
+              </figure>
+                <p class="compare-note">Real results, taken with a phone. Drag to compare; plates are blurred.</p>
+              </div>
             </div>
             <div class="paths">
               <div class="path">

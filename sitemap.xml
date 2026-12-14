@@ -11,6 +11,8 @@
     <image:image><image:loc>https://ioncodex.org/assets/mooncycle/him.jpg</image:loc></image:image>
     <image:image><image:loc>https://ioncodex.org/assets/autoshot/velar-after.jpg</image:loc></image:image>
     <image:image><image:loc>https://ioncodex.org/assets/autoshot/velar-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ioncodex.org/assets/autoshot/velar-premium-after.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ioncodex.org/assets/autoshot/velar-premium-before.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ioncodex.org/privacy.html</loc>
